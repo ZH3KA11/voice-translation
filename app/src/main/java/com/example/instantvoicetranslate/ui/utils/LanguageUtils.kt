@@ -10,6 +10,7 @@ object LanguageUtils {
         "fr" to "French",
         "zh" to "Chinese",
         "ko" to "Korean",
+        "bn" to "Bengali",
     )
 
     /** Target languages available with online translation (Yandex API). */
@@ -46,6 +47,7 @@ object LanguageUtils {
         "he" to "Hebrew",
         "bg" to "Bulgarian",
         "ka" to "Georgian",
+        "bn" to "Bengali",
     )
 
     /** Returns the appropriate target language list based on the current mode. */

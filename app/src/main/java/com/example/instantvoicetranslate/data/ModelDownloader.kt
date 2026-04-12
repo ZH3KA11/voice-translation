@@ -144,6 +144,20 @@ class ModelDownloader @Inject constructor(
                 decoderFile = "decoder-epoch-99-avg-1.int8.onnx",
                 joinerFile = "joiner-epoch-99-avg-1.int8.onnx",
             ),
+            "bn" to LanguageModelConfig(
+                dirName = "sherpa-onnx-streaming-zipformer-korean-2024-06-16",
+                baseUrl = "https://huggingface.co/alphacep/vosk-model-small-streaming-bn/resolve/main",
+                files = listOf(
+                    ModelFile("am-onnx/encoder.onnx", 9_0994_145),
+                    ModelFile("am-onnx/decoder.onnx", 2_093_080L),
+                    ModelFile("am-onnx/joiner.onnx", 1_026_462L),
+                    ModelFile("lang/tokens.txt", 6252L),
+                ),
+                modelType = "zipformer",
+                encoderFile = "encoder.onnx",
+                decoderFile = "decoder.onnx",
+                joinerFile = "joiner.onnx",
+            ),
         )
 
         fun getLanguageConfig(language: String): LanguageModelConfig? = LANGUAGE_MODELS[language]
